@@ -6,3 +6,6 @@ logs/*.jsonl
 
 # Local Netlify folder
 .netlify
+
+# Cartella generata dalla build
+dist/

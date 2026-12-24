@@ -8,7 +8,7 @@
     "validate:content": "node scripts/validate-content.js",
     "generate:indexes": "node scripts/generate-indexes.js",
     "build:content": "node scripts/build-content.js",
-    "build": "npm run validate:content && npm run build:content",
+    "build": "npm run validate:content && node scripts/build-dist.js",
     "orchestrator": "node automation/orchestrator/index.js",
     "ai:scout": "node automation/cli/scout.js",
     "ai:plan": "node automation/cli/plan.js",
